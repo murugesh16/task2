@@ -1,0 +1,13 @@
+
+*{
+    background-color:azure;
+}
+tr:nth-child(odd){
+    background-color: yellow;
+}
+.th{
+    background: linear-gradient(to right,blue);
+}
+.td{
+    color: red;
+}
